@@ -1,6 +1,6 @@
 """Data shapes for the Corner Bakery invoice script. No logic here."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime
 from decimal import Decimal
 
@@ -56,3 +56,12 @@ class Rejection:
 
 class OrderError(Exception):
     """Raised when an order breaks a rule. The message is the reason."""
+
+
+@dataclass
+class RunResult:
+    """Everything one run produced. Filled in while the run goes through files."""
+
+    invoices: list[Invoice] = field(default_factory=list)
+    rejections: list[Rejection] = field(default_factory=list)  # bad data: owner fixes
+    failures: list[Rejection] = field(default_factory=list)  # our bug: developer fixes
