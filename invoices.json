@@ -1,0 +1,52 @@
+[
+  {
+    "order_id": 1001,
+    "email": "ana@example.com",
+    "placed_at": "2026-12-19T08:15:00+01:00",
+    "lines": [
+      {
+        "sku": "BREAD-RYE",
+        "name": "Rye bread",
+        "qty": 2,
+        "unit_price": "32.50",
+        "line_total": "65.00"
+      },
+      {
+        "sku": "COFFEE",
+        "name": "Coffee",
+        "qty": 1,
+        "unit_price": "29.95",
+        "line_total": "29.95"
+      }
+    ],
+    "subtotal": "94.95",
+    "discount": "9.50",
+    "vat": "21.36",
+    "total": "106.81"
+  },
+  {
+    "order_id": 1002,
+    "email": "bo@example.com",
+    "placed_at": "2026-12-19T23:30:00-05:00",
+    "lines": [
+      {
+        "sku": "CROISSANT",
+        "name": "Croissant",
+        "qty": 3,
+        "unit_price": "18.00",
+        "line_total": "54.00"
+      },
+      {
+        "sku": "COFFEE",
+        "name": "Coffee",
+        "qty": 1,
+        "unit_price": "29.95",
+        "line_total": "29.95"
+      }
+    ],
+    "subtotal": "83.95",
+    "discount": "0.00",
+    "vat": "20.99",
+    "total": "104.94"
+  }
+]

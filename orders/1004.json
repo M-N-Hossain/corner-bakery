@@ -1,0 +1,8 @@
+{
+  "order_id": 1004,
+  "email": "cy@example.com",
+  "placed_at": "2026-12-19T12:00:00+01:00",
+  "items": [
+    {"sku": "CAKE", "qty": 1}
+  ]
+}

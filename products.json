@@ -1,4 +1,5 @@
 {
   "BREAD-RYE": {"name": "Rye bread", "price": "32.50"},
+  "CROISSANT": {"name": "Croissant", "price": "18.00"},
   "COFFEE": {"name": "Coffee", "price": "29.95"}
 }

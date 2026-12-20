@@ -1,0 +1,10 @@
+{
+  "order_id": 1001,
+  "email": "ana@example.com",
+  "placed_at": "2026-12-19T08:15:00+01:00",
+  "items": [
+    {"sku": "BREAD-RYE", "qty": 2},
+    {"sku": "COFFEE", "qty": 1}
+  ],
+  "discount_percent": 10
+}
