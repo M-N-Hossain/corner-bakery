@@ -16,14 +16,14 @@ def round_money(amount: Decimal) -> Decimal:
 def build_invoice(order: Order, products: dict[str, Product]) -> Invoice:
     """Calculate an invoice. Assumes parse_order already checked the order."""
     invoice_lines: list[InvoiceLine] = []
-    for order_line in order.lines:
-        product = products[order_line.sku]
-        line_total = round_money(product.price * order_line.qty)
+    for item in order.items:
+        product = products[item.sku]
+        line_total = round_money(product.price * item.qty)
         invoice_lines.append(
             InvoiceLine(
-                sku=order_line.sku,
+                sku=item.sku,
                 name=product.name,
-                qty=order_line.qty,
+                qty=item.qty,
                 unit_price=product.price,
                 line_total=line_total,
             )

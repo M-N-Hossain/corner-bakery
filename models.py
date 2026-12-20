@@ -13,7 +13,7 @@ class Product:
 
 
 @dataclass(frozen=True)
-class OrderLine:
+class OrderItem:
     sku: str
     qty: int
 
@@ -23,7 +23,7 @@ class Order:
     order_id: int
     email: str
     placed_at: datetime  # always aware (has an offset)
-    lines: tuple[OrderLine, ...]
+    items: tuple[OrderItem, ...]
     discount_percent: int  # 0 if the field was missing
 
 
